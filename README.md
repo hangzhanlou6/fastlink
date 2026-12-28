@@ -1,7 +1,5 @@
 # Fastlink：随时切换设备，依然高效
 
-![Fastlink 官网](assets/og-image.png)
-
 [**前往 Fastlink 官网 →**](https://fastlinkapp.online)
 
 Fastlink 适合希望在办公电脑、手机和平板间轻松切换的用户。搜索 Fastlink 官网、Fastlink 登录或 Fastlink 下载时，直接进入官网即可查看客户端、账户入口和服务方案。
